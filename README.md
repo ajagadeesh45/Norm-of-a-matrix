@@ -5,9 +5,13 @@ To write a program to find the 1-norm, 2-norm and infinity norm of the matrix an
 1.	Hardware – PCs
 2.	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
-	1. Get the input matrix using np.array()   
-    2. Find the 2-norm of the matrix using np.linalg.norm()
-	3. Print the norm of the matrix in two decimal places.
+  1. Start the program and import the NumPy library (`import numpy as np`). 
+  2. Get the input matrix from the user and store it as a NumPy array using `np.array()`.
+  3. Compute the 1-norm of the matrix using `np.linalg.norm(matrix, 1)`.
+  4. Compute the 2-norm of the matrix using `np.linalg.norm(matrix, 2)`.
+  5. Compute the infinity norm of the matrix using `np.linalg.norm(matrix, np.inf)`.
+  6. Display all three calculated matrix norms formatted to two decimal places.
+  7. Stop the program.
 ## Program:
 ```Python
 # Register No: 212224230098
